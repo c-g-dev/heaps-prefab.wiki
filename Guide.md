@@ -63,7 +63,7 @@ typedef PrefabConfig = {
 
 ### Step 1: Inside `Loader.init()`
 
-1. **File Extraction**: The `/src` and `/res` folders from each `.prefab` are extracted to the OS's `TEMP` folder. You can scope prefabs per project by passing a name to `Loader.init(\"my-project-name\")`. Without a name, it defaults to `TEMP/heaps-prefabs/default`, shared across all projects.
+1. **File Extraction**: The `/src` and `/res` folders from each `.prefab` are extracted to the OS's `TEMP` folder. You can scope prefabs per project by passing a name to `Loader.init("my-project-name")`. Without a name, it defaults to `TEMP/heaps-prefabs/default`, shared across all projects.
 2. **Classpath Update**: The `/src` folder is added to the classpath. Be cautious with package naming in `/src` to avoid conflicts.
 3. **Resource Registration**: All contents of `/res` are registered with the Heaps resource system using `LocalRes` from `heaps-local-res`, scoped to the `TEMP` folder.
    - **Note**: Use `LocalRes` to access resources within prefabs, as the standard Heaps resource system won’t find them otherwise after import.
