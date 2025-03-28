@@ -118,6 +118,3 @@ Look at these examples to see how prefabs are made. I'd suggest building your ow
 1. If `prefab.json` specifies a `builderClass`, use it.
 2. Otherwise, look for an autowired builder matching `prefab.type`.
 3. If no match is found, default to `h2d.Object`.
-
-## Examples
-Explore the provided examples to understand prefab creation. Explicitly defining builders is the best way to ensure clarity and control in your workflow.
