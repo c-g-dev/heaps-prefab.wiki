@@ -10,7 +10,7 @@ prefab.json
 
 ## Structure of `prefab.json`
 
-The `prefab.json` file is inspired by nayata's prefab system, with some modifications. Future updates may refine this structure to better align with this project's goals. Below is the typedef for `PrefabConfig`, shown as raw Markdown inside a code block:
+The `prefab.json` file is inspired by nayata's prefab system, with some modifications. Future updates may refine this structure to better align with this project's goals:
 
 ```
 typedef Field = { 
